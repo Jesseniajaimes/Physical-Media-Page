@@ -1,8 +1,8 @@
 /* Author: Jessenia Jaimes
    Date: 11/29/2026
-   File Name: index.html */
+   File Name: style.css */
 
-/* 1. CSS Reset */
+/* CSS Reset */
 body, header, nav, main, footer, section, article, figure, figcaption,
 h1, h2, h3, p, ul, li, table, thead, tbody, tr, th, td, form, label, input, textarea, button {
     margin: 0;
@@ -11,7 +11,7 @@ h1, h2, h3, p, ul, li, table, thead, tbody, tr, th, td, form, label, input, text
     box-sizing: border-box;
 }
 
-/* 2. Base & Mobile Styles */
+/* Base & Mobile Styles */
 body {
     background-color: #eef1f6;
     color: #1e242b;
@@ -45,7 +45,7 @@ header p {
     margin-top: 0.25rem;
 }
 
-/* 3. Navigation */
+/* Navigation */
 nav {
     background-color: #2d3748;
     margin: 0.75rem 0 1.5rem;
@@ -84,7 +84,7 @@ h2 {
     padding-bottom: 0.35rem;
 }
 
-/* 4. Dashboard Stats & Lists (Home & Wishlist) */
+/* Dashboard Stats & Lists (Home & Wishlist) */
 .stats-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -115,7 +115,7 @@ h2 {
     margin-bottom: 0.5rem;
 }
 
-/* 5. Mobile-First Media Grid */
+/* Mobile-First Media Grid */
 .media-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -123,7 +123,7 @@ h2 {
     padding: 10px 0;
 }
 
-/* 6. Interactive Media Cards */
+/* Interactive Media Cards */
 .media-card {
     background-color: #ffffff;
     border-radius: 10px;
@@ -152,7 +152,7 @@ h2 {
     outline: 2px solid #2b6cb0;
 }
 
-/* 7. Audio Preview & Transcript */
+/* Audio Preview & Transcript */
 .audio-preview {
     background-color: #ffffff;
     padding: 1.25rem;
@@ -180,7 +180,7 @@ h2 {
     margin-top: 0.5rem;
 }
 
-/* 8. Hardware Specs Table */
+/* Hardware Specs Table */
 .table-wrapper {
     overflow-x: auto;
 }
@@ -211,7 +211,7 @@ h2 {
     background-color: #f4f6f9;
 }
 
-/* 9. Contact / Suggestion Form */
+/* Contact / Suggestion Form */
 .contact-form {
     background-color: #ffffff;
     padding: 1.5rem;
@@ -259,7 +259,7 @@ h2 {
     background-color: #2b6cb0;
 }
 
-/* 10. Footer */
+/* Footer */
 footer {
     text-align: center;
     padding: 1.5rem 0;
@@ -267,7 +267,7 @@ footer {
     font-size: 0.9rem;
 }
 
-/* 11. Tablet Breakpoint (min-width: 768px) */
+/* Tablet Breakpoint (min-width: 768px) */
 @media (min-width: 768px) {
     nav li {
         display: inline-block;
@@ -284,7 +284,7 @@ footer {
     }
 }
 
-/* 12. Desktop Breakpoint (min-width: 1024px) */
+/* Desktop Breakpoint (min-width: 1024px) */
 @media (min-width: 1024px) {
     .media-grid {
         grid-template-columns: repeat(4, 1fr);
@@ -292,7 +292,7 @@ footer {
     }
 }
 
-/* 13. Accessibility: Reduced Motion */
+/* Accessibility: Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
     .media-card {
         transition: none;
